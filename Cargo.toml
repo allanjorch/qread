@@ -1,0 +1,23 @@
+[package]
+name = "qread"
+version = "0.1.0"
+edition = "2024"
+description = "Locate and decode QR codes in an image"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/allanjorch/qread"
+keywords = ["qr", "qrcode", "cli", "barcode"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+arboard = { version = "3.6.1", features = ["wayland-data-control"] }
+clap = { version = "4.6.6", features = ["derive"] }
+image = "0.25.10"
+owo-colors = { version = "4.3.0", features = ["supports-colors"] }
+rqrr = "0.10.1"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.151"
+thiserror = "2.0.20"
+
+[dev-dependencies]
+qrcode = { version = "0.14.1", features = ["image"] }
